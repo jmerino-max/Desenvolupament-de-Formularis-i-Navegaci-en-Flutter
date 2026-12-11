@@ -1,0 +1,5 @@
+﻿00:00 +0: loading C:/Users/jorme/Desktop/CFGS/2º/Programacion multimedia y dispositivos/Desenvolupament de Formularis i Navegació en Flutter/test/widget_test.dart
+00:00 +0: Con los campos vacíos se muestran los errores
+00:01 +1: Un correo inválido muestra error de formato
+00:01 +2: Flujo completo devuelve "Confirmado"
+00:03 +3: All tests passed!
