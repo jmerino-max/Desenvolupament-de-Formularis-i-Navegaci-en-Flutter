@@ -51,7 +51,12 @@ flutter test           # ejecuta los tests
 flutter analyze        # análisis estático del código
 ```
 
-En Android Studio: **File › Open** sobre esta carpeta, elegir dispositivo y pulsar ▶ Run.
+En Android Studio: **File › Open** sobre esta carpeta, elegir el emulador **Medium Phone API 37** como dispositivo y pulsar ▶ Run.
+
+> **Nota:** la ruta de la carpeta contiene caracteres no ASCII (`2º`, `ó`), y por eso Android no compilaba. Se ha añadido `android.overridePathCheck=true` en `android/gradle.properties` para solucionarlo.
+> El dispositivo *Windows (desktop)* no funciona en este PC porque necesita Visual Studio con C++.
+
+Capturas: `docs/evidencias/captura_emulador_android.png` (emulador Android) y `docs/evidencias/captura_formulario_web.jpg` (web).
 
 > Si faltan las carpetas de plataforma (`android/`, `web/`, `windows/`), se generan con:
 > `flutter create . --project-name formularis_navegacio --platforms=android,web,windows`
